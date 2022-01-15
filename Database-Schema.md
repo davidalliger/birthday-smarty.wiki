@@ -1,0 +1,38 @@
+# Database Schema
+## Users
+| name | data type | constraints |
+|------|-----|---|
+| id | serial | primary key |
+| username | string | not null |
+| email | string | not null, unique |
+| hashedPassword | string | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+## Buddies
+| name | data type | constraints |
+|------|-----|---|
+| id | serial | primary key |
+| userId | integer | not null, foreign key |
+| birthday | datetime | not null |
+| groupId | integer | not null, foreign key |
+| gift | boolean |
+| mute | boolean | 
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+## Groups
+| name | data type | constraints |
+|------|-----|---|
+| id | serial | primary key |
+| beforeNum | integer | not null |
+| beforeUnitId | integer| not null, foreign key |
+| frequencyNum | integer | not null |
+| frequencyUnitId | integer| not null, foreign key |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+## TimeUnits
+| name | data type | constraints |
+|------|-----|---|
+| id | serial | primary key |
+| name | string | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
