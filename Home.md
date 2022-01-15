@@ -1,1 +1,2 @@
-Welcome to the birthday-smarty wiki!
+# Birthday Smarty Wiki
+
