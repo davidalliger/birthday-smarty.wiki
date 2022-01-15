@@ -19,6 +19,8 @@
 | mute | boolean | 
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
+* userId references table Users
+* groupId references table Groups 
 ## Groups
 | name | data type | constraints |
 |------|-----|---|
@@ -29,6 +31,8 @@
 | frequencyUnitId | integer| not null, foreign key |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
+* beforeUnitId references table TimeUnits
+* frequencyUnitId references table TimeUnits
 ## TimeUnits
 | name | data type | constraints |
 |------|-----|---|
