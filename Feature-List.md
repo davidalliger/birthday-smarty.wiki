@@ -4,7 +4,6 @@ Birthday Smarty is a birthday reminder app that helps users remember important b
 
 ### 1. Users
 * An unregistered user can sign up for an account
-* An unregistered user can log in to a demo user account to try out the application
 * A registered user can log in to his or her account
 * A registered user can log out of his or her account
 
