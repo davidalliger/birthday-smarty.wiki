@@ -21,7 +21,7 @@ Birthday Smarty is a birthday reminder app that helps users remember important b
 * A registered and logged-in user can edit a group's details
 * A registered and logged-in user can delete a group
 
-## Potential Future Updates
+## Possible Future Updates
 ### 4. Search
 * A registered and logged-in user can search for a buddy by name
 
