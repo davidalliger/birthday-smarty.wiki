@@ -30,3 +30,6 @@ Birthday Smarty is a birthday reminder app that helps users remember important b
 * A registered and logged-in user can import contacts from smartphone
 * A registered and logged-in user can import birthdays from calendar
 
+### 6. Add multiple buddies to a group at once
+* A registered and logged-in user can add multiple buddies to a group at once
+
