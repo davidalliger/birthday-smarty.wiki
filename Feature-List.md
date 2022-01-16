@@ -1,6 +1,8 @@
-# MVP Feature List
+# Feature List
 
 Birthday Smarty is a birthday reminder app that helps users remember important birthdays. Users can organize their loved ones into groups and configure reminder settings to suit their needs.
+
+## MVP Features
 
 ### 1. Users
 * An unregistered user can sign up for an account
