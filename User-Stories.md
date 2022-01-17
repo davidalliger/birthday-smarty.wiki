@@ -45,7 +45,7 @@
 * I can edit the form information and press a save button at the bottom of the form.
 * When I click the save button, my buddy's information will be updated, and I will be redirected to the buddies view of the home page.
 * If I submit invalid information, I will be redirected to the edit buddy page, and I will receive one or more error messages informing me why the information was invalid. The form will be prepopulated with any valid values I have provided.
-* At the top of the edit buddy page, there will be a cancel button that I can press to be redirected to the buddies page.
+* At the top of the edit buddy page, there will be a cancel button that I can press to be redirected to the buddies view of the home page.
 ### 4. Remove a buddy
 * As a registered and logged-in user, I want to be able to remove a buddy from my buddy list, so that I no longer see that person when I use the application.
 #### Acceptance Criteria
