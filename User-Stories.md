@@ -31,7 +31,7 @@
 * When I submit valid information, my new buddy will be added to my buddy list and I will be redirected to the buddies view of the home page.
 * If I submit invalid information, I will be redirected to the add buddy page, and I will receive one or more error messages informing me why the information was invalid. The form will be prepopulated with any valid values I have provided.
 ### 2. View a buddy's details
-* As a registered and logged-in user, I want to be able to view a buddy's details, so that I can verify if everything is correct and configured the way I want it.
+* As a registered and logged-in user, I want to be able to view a buddy's details, so that I can verify everything is correct and configured the way I want it.
 #### Acceptance Criteria
 * On the buddies view of the home page, I can select a buddy from my buddy list to view his or her details.
 * On the buddy detail page, I will see the buddy's details listed.
@@ -65,7 +65,7 @@
 * When I submit valid information, my new group will be added to my group list and I will be redirected to the groups view of the home page.
 * If I submit invalid information, I will be redirected to the add group page, and I will receive one or more error messages informing me why the information was invalid. The form will be prepopulated with any valid values I have provided.
 ### 2. View a group's details
-* As a registered and logged-in user, I want to be able to view a group's details, so that I can verify if everything is correct and configured the way I want it.
+* As a registered and logged-in user, I want to be able to view a group's details, so that I can verify everything is correct and configured the way I want it.
 #### Acceptance Criteria
 * On the groups view of the home page, I can select a group from my group list to view the group's details.
 * On the group detail page, I will see the group's details listed.
