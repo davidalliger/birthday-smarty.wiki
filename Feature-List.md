@@ -33,3 +33,6 @@ Birthday Smarty is a birthday reminder app that helps users remember important b
 ### 6. Add multiple buddies to a group at once
 * A registered and logged-in user can add multiple buddies to a group at once
 
+### 7. Calendar view
+* A registered and logged-in user can enter a calendar view to see how many birthdays are in a given week or month
+
