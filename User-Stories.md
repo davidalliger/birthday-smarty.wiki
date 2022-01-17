@@ -30,6 +30,7 @@
 * At the bottom of the form, there will a button that I can press to submit my buddy's information.
 * When I submit valid information, my new buddy will be added to my buddy list and I will be redirected to the buddies view of the home page.
 * If I submit invalid information, I will be redirected to the add buddy page, and I will receive one or more error messages informing me why the information was invalid. The form will be prepopulated with any valid values I have provided.
+* At the top of the add buddy page, there will be a cancel button that I can press to be redirected to the buddies view of the home page.
 ### 2. View a buddy's details
 * As a registered and logged-in user, I want to be able to view a buddy's details, so that I can verify everything is correct and configured the way I want it.
 #### Acceptance Criteria
