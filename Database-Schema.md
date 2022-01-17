@@ -3,7 +3,7 @@
 | name | data type | constraints |
 |------|-----|---|
 | id | serial | primary key |
-| username | string | not null |
+| username | string | unique, not null |
 | email | string | not null, unique |
 | birthday | datetime | not null |
 | hashedPassword | string | not null |
