@@ -14,7 +14,7 @@
 * On the home page, there will be a button to log in.
 * On the log in page, there will be a form with fields for username and password.
 * There will be a submit button below the form that I can press to submit my information.
-* If I submit valid information, I will be logged in and redirected to the homepage.
+* If I submit valid information, I will be logged in and redirected to the home page.
 * If I submit invalid information, I will be redirected to the log in page, and I will receive one or more error messages informing me why the information was invalid. The form will be prepopulated with any valid values I have provided.
 ### 3. Log out
 * As a registered and logged-in user, I want to be able to log out, so that no one else can use my account while I am away from the computer or device.
