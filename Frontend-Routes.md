@@ -12,7 +12,7 @@ This page displays a log in form.
 * GET /login
 * POST /login
 ## /buddies
-This page redirects to the buddies view of the home page.
+This will redirect to the buddies view of the home page.
 * GET /buddies
 * POST /buddies
 ## /buddies/new
@@ -30,7 +30,7 @@ This page displays a confirmation page for deleting a buddy.
 * GET /buddies/:id/delete
 * POST /buddies/:id/delete
 ## /groups
-This page redirects to the groups view of the home page.
+This will redirect to the groups view of the home page.
 * GET /groups
 * POST /groups
 ## /groups/new
