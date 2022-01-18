@@ -35,6 +35,7 @@
 | updatedAt | datetime | not null |
 * beforeUnitId references table TimeUnits
 * frequencyUnitId references table TimeUnits
+* colorId references table Colors
 ## TimeUnits
 | name | data type | constraints |
 |------|-----|---|
